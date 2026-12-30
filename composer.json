@@ -1,0 +1,33 @@
+{
+    "name": "danielmabadeje/nativephp-mobile-ios-tabs",
+    "description": "iOS-style floating translucent bottom tab bar presentation for NativePHP Mobile on Android.",
+    "type": "nativephp-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Daniel Mabadeje",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "nativephp/mobile": "^4.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "DanielMabadeje\\NativephpMobileIosTabs\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "DanielMabadeje\\NativephpMobileIosTabs\\IosTabsServiceProvider"
+            ]
+        },
+        "nativephp": {
+            "manifest": "nativephp.json"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
